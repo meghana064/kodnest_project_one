@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KodNest Premium Build System — Demo</title>
+  <link rel="stylesheet" href="design-system/tokens.css">
+  <link rel="stylesheet" href="design-system/base.css">
+</head>
+<body>
+  <div class="kn-app">
+    <header class="kn-topbar">
+      <span>Project Alpha</span>
+      <span>Step 2 / 5</span>
+      <span class="kn-badge kn-badge-progress">In Progress</span>
+    </header>
+
+    <section class="kn-context-header">
+      <h1>Define the core flow</h1>
+      <p class="kn-subtext">Describe the main user path so the build can match it.</p>
+    </section>
+
+    <main class="kn-main">
+      <div class="kn-workspace">
+        <div class="kn-card" style="margin-bottom: var(--kn-space-2);">
+          <p class="kn-prose" style="margin: 0;">Primary workspace. Main product interaction lives here. Use clean cards and the spacing scale.</p>
+        </div>
+        <div class="kn-card">
+          <label style="display: block; margin-bottom: var(--kn-space-1);">Flow description</label>
+          <textarea class="kn-input" rows="4" style="width: 100%; resize: vertical;" placeholder="User signs up → verifies email → completes profile…"></textarea>
+        </div>
+      </div>
+
+      <aside class="kn-panel">
+        <p class="kn-prose" style="margin-top: 0; font-size: 0.9375rem;">Short step explanation. One paragraph. No hype.</p>
+        <div class="kn-card" style="margin: var(--kn-space-2) 0;">
+          <code style="font-size: 0.875rem; word-break: break-all;">Copyable prompt or command</code>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: var(--kn-space-1);">
+          <button type="button" class="kn-btn-secondary">Copy</button>
+          <button type="button" class="kn-btn-primary">Build in Lovable</button>
+          <button type="button" class="kn-btn-secondary">It Worked</button>
+          <button type="button" class="kn-btn-secondary">Error</button>
+          <button type="button" class="kn-btn-secondary">Add Screenshot</button>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="kn-proof-footer">
+      <label class="kn-proof-item"><input type="checkbox"> UI Built</label>
+      <label class="kn-proof-item"><input type="checkbox"> Logic Working</label>
+      <label class="kn-proof-item"><input type="checkbox"> Test Passed</label>
+      <label class="kn-proof-item"><input type="checkbox"> Deployed</label>
+    </footer>
+  </div>
+</body>
+</html>

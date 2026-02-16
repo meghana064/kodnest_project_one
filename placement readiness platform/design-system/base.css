@@ -1,0 +1,171 @@
+/**
+ * KodNest Premium Build System — Base Styles
+ * Import after tokens.css. Provides layout structure and global defaults.
+ */
+
+@import "./tokens.css";
+
+/* ——— Reset / Base ——— */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--kn-background);
+  color: var(--kn-text-primary);
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body-size);
+  line-height: var(--kn-body-line);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ——— Layout structure ——— */
+.kn-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.kn-topbar {
+  height: var(--kn-topbar-height);
+  padding: 0 var(--kn-space-3);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: var(--kn-border);
+  flex-shrink: 0;
+}
+
+.kn-context-header {
+  padding: var(--kn-space-4) var(--kn-space-3);
+  flex-shrink: 0;
+}
+
+.kn-context-header h1 {
+  font-family: var(--kn-font-serif);
+  font-size: var(--kn-heading-lg);
+  font-weight: 600;
+  margin: 0 0 var(--kn-space-1) 0;
+  letter-spacing: 0.02em;
+}
+
+.kn-context-header .kn-subtext {
+  font-size: var(--kn-body-size);
+  margin: 0;
+  max-width: var(--kn-text-max-width);
+}
+
+.kn-main {
+  flex: 1;
+  display: flex;
+  padding: var(--kn-space-3);
+  gap: var(--kn-space-3);
+  min-height: 0;
+}
+
+.kn-workspace {
+  width: var(--kn-workspace-width);
+  min-width: 0;
+}
+
+.kn-panel {
+  width: var(--kn-panel-width);
+  min-width: 0;
+  border-left: var(--kn-border);
+  padding-left: var(--kn-space-3);
+}
+
+.kn-proof-footer {
+  height: var(--kn-footer-height);
+  padding: 0 var(--kn-space-3);
+  display: flex;
+  align-items: center;
+  gap: var(--kn-space-4);
+  border-top: var(--kn-border);
+  flex-shrink: 0;
+}
+
+.kn-proof-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--kn-space-1);
+  font-size: var(--kn-body-size);
+  cursor: pointer;
+}
+
+.kn-proof-item input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--kn-accent);
+}
+
+/* ——— Status badge (Top Bar) ——— */
+.kn-badge {
+  padding: var(--kn-space-1) var(--kn-space-2);
+  border-radius: var(--kn-radius);
+  font-size: 0.875rem;
+  border: var(--kn-border);
+}
+
+.kn-badge-progress {
+  border-color: var(--kn-warning);
+  color: var(--kn-warning);
+}
+
+/* ——— Text blocks (max width) ——— */
+.kn-prose {
+  max-width: var(--kn-text-max-width);
+}
+
+/* ——— Buttons (reference) ——— */
+.kn-btn-primary {
+  background: var(--kn-accent);
+  color: var(--kn-background);
+  border: none;
+  padding: var(--kn-space-1) var(--kn-space-2);
+  border-radius: var(--kn-radius);
+  font-size: var(--kn-body-size);
+  cursor: pointer;
+  transition: opacity var(--kn-transition), background-color var(--kn-transition);
+}
+
+.kn-btn-primary:hover {
+  opacity: 0.92;
+}
+
+.kn-btn-secondary {
+  background: transparent;
+  color: var(--kn-text-primary);
+  border: var(--kn-border);
+  padding: var(--kn-space-1) var(--kn-space-2);
+  border-radius: var(--kn-radius);
+  font-size: var(--kn-body-size);
+  cursor: pointer;
+  transition: border-color var(--kn-transition), color var(--kn-transition);
+}
+
+.kn-btn-secondary:hover {
+  border-color: var(--kn-accent);
+  color: var(--kn-accent);
+}
+
+/* ——— Cards (reference) ——— */
+.kn-card {
+  border: var(--kn-border);
+  border-radius: var(--kn-radius);
+  padding: var(--kn-space-2);
+  background: var(--kn-background);
+}
+
+/* ——— Inputs (reference) ——— */
+.kn-input {
+  border: var(--kn-border);
+  border-radius: var(--kn-radius);
+  padding: var(--kn-space-1) var(--kn-space-2);
+  font-size: var(--kn-body-size);
+  transition: border-color var(--kn-transition);
+}
+
+.kn-input:focus {
+  outline: none;
+  border-color: var(--kn-accent);
+}
